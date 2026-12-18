@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>JavaScript HTML Events</h2>
+    <p>Clock the button to display the date</p>
+    <button onclick={displayDate()}>The time is?</button>
+    <p id="demo"></p>
+
+    <button id="click">Click Me</button>
+    <script>
+        function displayDate(){
+            document.getElementById("demo").innerHTML=Date();
+        }
+
+        let buttonElement=document.getElementById("click");
+        buttonElement.addEventListener('click', function(){
+            buttonElement.style.color='red';
+            alert('Button Clicked');
+        });
+    </script>
+</body>
+</html>

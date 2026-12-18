@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To Do</title>
+    <style>
+        .main-div{
+            height: 500px;
+            width: 500px;
+            background-color: antiquewhite;
+            border-radius: 5px;
+            
+        }
+        ul li{
+            list-style: none;
+            font-size: 20px;
+            padding: 12px 8px 12px 5px;
+            user-select: none;
+            cursor: pointer;
+            position: relative;
+        }
+
+        ul li::before{
+            content: '';
+            position: absolute;
+            height: 20px;
+            width: 20px;
+            
+            background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSaSUyVqgA4w4YdWe4qDIEEXiHR2lyCHrMTlJPXOR2nTagj2oMDUCt_LeQA2jEGPaDQkTQ&usqp=CAU);
+            background-size: cover;
+            background-position: center;
+            top: 12px;
+            left: 8px ;
+        }
+
+        ul li.checked::before{
+            background-image: url(https://cdn.icon-icons.com/icons2/3251/PNG/512/checkbox_checked_regular_icon_203781.png);
+        }
+        ul li span{
+            position: absolute;
+            right: 0;
+            top: 5px;
+            width: 40px;
+            height: 40px;
+            font-size: 22px;
+            color: #555;
+            line-height: 40px;
+            text-align: center;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="main-div">
+        <h1>To-Do List</h1>
+        <div class="list">
+            <input type="text" id="input-box" paceholder="Text">
+            <button onclick="addTask()">Add</button>
+        </div>
+        <!-- <div class="add"> -->
+            <ul id="add-list">
+                <!-- <li>task 1</li>
+                <li>task 2</li>
+                <li>task 3</li> -->
+            </ul>
+        <!-- </div> -->
+    </div>
+
+    <script src="to-do.js"></script>
+</body>
+</html>
